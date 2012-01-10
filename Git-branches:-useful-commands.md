@@ -1,0 +1,23 @@
+Update the list of remote branches:
+```
+git remote update
+```
+
+See all branches, including remote:
+```
+git branch -a
+```
+
+Example output:
+```
+* master
+  remotes/origin/DavePlotting
+  remotes/origin/master
+```
+
+Checkout a new branch:
+```
+git checkout -b DavePlotting origin/DavePlotting
+```
+
+This creates a local tracking branch of the remote branch DavePlotting
