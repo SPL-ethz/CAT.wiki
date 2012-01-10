@@ -20,4 +20,6 @@ Checkout a new branch:
 git checkout -b DavePlotting origin/DavePlotting
 ```
 
-This creates a local tracking branch of the remote branch DavePlotting
+This creates a local tracking branch of the remote branch DavePlotting, and switches to this branch.
+
+You should now have the latest update to this new branch.
