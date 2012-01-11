@@ -1,0 +1,1 @@
+- Why do we have private and dependent properties in the distribution class? I didn't get it so far... ~T
