@@ -1,7 +1,9 @@
-If you have local(, not committed) changes and want to get rid of them (maybe you were just trying something) by overwriting them with the remote version of the same branch, an easy way is the following
+If you have local (commited, or not) changes and want to get rid of them (maybe you were just trying something) and go back to a previous version
 
 open gitk (e.g. from git bash: "git gui" --> show all branches)
 
-right click on the remote version of the branch --> "reset master to here" --> "hard"
+right click on the commit you want to back to--> "reset master to here" --> "hard"
+
+Do not go back further than the remote branch, as this will cause major havoc and a bunch of kittens will be executed!
 
 et voila!
