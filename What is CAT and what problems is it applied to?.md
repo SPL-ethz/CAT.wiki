@@ -1,1 +1,0 @@
-What is Cat and which problems is it applied to?
