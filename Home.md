@@ -6,4 +6,6 @@ May the memes be with you!
 
 [[Where can I download the Crystallization Analysis Toolbox (CAT)?]]
 
+[[How can I install the CAT?]]
+
 
