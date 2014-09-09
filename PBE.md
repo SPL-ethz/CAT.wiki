@@ -8,11 +8,11 @@ Fundamental to the formulation of population balance is the assumption that ther
 
 The overall description of the system is given by this PBE coupled to the usual differential equation of mass conservation (material balance).
 
-PBEs are applied mainly in
+PBEs are applied mainly applied by
 <ul>
-<li>chemical engineering (crystallization)</li>
-<li>food production (emulsions and sterilization) </li>
-<li>biophysicists (population of cells)</li>
+<li>chemical engineers (crystallization)</li>
+<li>food scientists (emulsions and sterilization) </li>
+<li>biophysicists (population of cells).</li>
 </ul>
 
 
