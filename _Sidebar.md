@@ -1,7 +1,7 @@
 <ul> 
 <li>[[Home]]</li>
   <ul> 
-      <li>[[PBE]]
+      <li> [[PBE]] </li>
   </ul> 
-<li>[What is CAT?](https://github.com/SPLIfA/CAT/wiki/What-is-CAT-and-to-which-problems-is-it-applied%3F)</li> 
+<li> [[What is CAT]] </li> 
 </ul>
