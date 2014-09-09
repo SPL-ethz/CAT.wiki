@@ -15,7 +15,7 @@ May the memes be with you!
 
 [Where can I download the Crystallization Analysis Toolbox (CAT)?](https://github.com/SPLIfA/CAT/wiki/Download) 
 
-[[How can I install the CAT?]]
+[How can I install CAT](https://github.com/SPLIfA/CAT/wiki/Install)
 
 [[Contact]]
 
