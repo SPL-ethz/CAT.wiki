@@ -7,5 +7,10 @@
   </ul> 
 <li> [[Download]] </li> 
 <li> [[Install]] </li> 
+<li> [[How to use]] </li>
+<ul> 
+      <li> [[Graphical User Interface]] </li>
+      <li> [[Load demo files]] </li>
+  </ul> 
 <li> [[Contact]] </li> 
 </ul>
