@@ -7,7 +7,6 @@ May the memes be with you!
 <h3>Crystallization Analysis Toolbox (CAT) – <br>
  An Open Source Population Balance Equation Solver</h3>
 
-
 [[What is CAT and to which problems is it applied?]]
 
 [[Where can I download the Crystallization Analysis Toolbox (CAT)?]]
