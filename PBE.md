@@ -11,7 +11,6 @@ The overall description of the system is given by this PBE coupled to the usual 
 
 
 <small> 
-###### [1] Ramkrishna, D., & Singh, M. R. (2014). Population Balance Modeling: Current Status and Future Prospects. Annual review of chemical and biomolecular engineering, (0) 
-
-###### [2] Ramkrishna, D. (2000). Population Balances. Academic Press.
+   > [1] Ramkrishna, D., & Singh, M. R. (2014). Population Balance Modeling: Current Status and Future Prospects. Annual review of chemical and biomolecular engineering, (0) <br>
+[2] Ramkrishna, D. (2000). Population Balances. Academic Press.
 </small>
