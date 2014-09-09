@@ -1,4 +1,4 @@
-The following information are extracted from [1] and [2]:
+The following information are extracted from [1] and [2].
 
 The population balance equation (PBE) is concerned with modeling a system composed of a continuous or discrete number of entities interacting with their environment, generally assumed to be a continuous phase. Usually the entities are particles. 
 
