@@ -1,4 +1,4 @@
-CAT has been programmed by 
+CAT is developed by 
 
 <address>
 M.Iggland <br>
