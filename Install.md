@@ -6,7 +6,7 @@ Once this is done, either add the folder to your Matlab path by:
 ###### Adding the folder to the path:
     >> addpath(folder)
 
-###### Optionally, save the path for future Matlab sessions by running:
+###### Optionally, save the path for future Matlab sessions by running: 
     >> savepath
 
 <!-->
