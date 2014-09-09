@@ -8,4 +8,6 @@ May the memes be with you!
 
 [[How can I install the CAT?]]
 
+[[Contact]]
+
 
