@@ -1,5 +1,5 @@
-<h3>Crystallization Analysis Toolbox (CAT) – <br>
- An Open Source Population Balance Equation Solver</h3>
+ <h3>Crystallization Analysis Toolbox (CAT) –  
+ An Open Source PBE Solver </h3> ![CAT](http://129.132.152.20/CATWIKI/catlogothumb.jpg)
 
 
 ***
