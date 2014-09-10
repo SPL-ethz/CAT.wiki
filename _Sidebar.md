@@ -12,5 +12,5 @@
       <li> [[Graphical User Interface]] </li>
       <li> [[Load demo files]] </li>
   </ul> 
-<li> [[Contact]] </li> 
+<li> [[Team]] </li> 
 </ul>
