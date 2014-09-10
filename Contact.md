@@ -5,12 +5,10 @@
 
 of ETH Zurich, Switzerland.
 
-Current Team Members:
-
+*Current Team Members:*  
 [Dave Ochsenbein](https://github.com/bizzinho)  
 <a href="mailto:ochsenbein@control.ee.ethz.ch"> ochsenbein@control.ee.ethz.ch</a>  
 [Personal Page](http://control.ee.ethz.ch/~daveo/)  
 
-**Former team members:**
-
+*Former team members:*  
 [Martin Iggland](https://github.com/miggland) <br>
