@@ -1,8 +1,5 @@
-<table border="0"><tr><td width="400"><h3>Crystallization Analysis Toolbox (CAT) –  
+<table border="0"><tr><td width="350"><h3>Crystallization Analysis Toolbox (CAT) –  
  An Open Source PBE Solver</h3></td> <td><img width="500" src="http://129.132.152.20/CATWIKI/catlogothumb.jpg"></td></table>
-
-
-***
 
 Population balance modeling is a widely used framework that can be utilized to describe the evolution of a population of particulate objects, characterized by a number of internal characteristic coordinates (e.g. their size) over time [1-4]. While an extensive literature on solution strategies for such systems exist, the mastering and implementation of these tools may be a time-consuming endeavor.
 
