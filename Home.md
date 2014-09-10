@@ -1,9 +1,3 @@
-<!-->
-Welcome to the PBEToolbox wiki!
-
-May the memes be with you!
-<!-->
-
 <h3>Crystallization Analysis Toolbox (CAT) – <br>
  An Open Source Population Balance Equation Solver</h3>
 
@@ -20,7 +14,7 @@ May the memes be with you!
 [[Contact]]
 <!-->
 
-Population balance modelling is a widely used framework that can be utilized to describe the evolution of a population of particles, characterized by their size, over time [1-4]. While an extensive literature on solution strategies for such systems exist, the mastering and implementation of these tools may be a time-consuming endeavour. The Crystallization Analysis Toolbox (CAT) is a free and open-source tool for MATLAB currently under development, that is designed to facilitate access to population balance equations (PBEs) to crystallization experts unfamiliar with this framework, but with an interest in modelling (semi-)batch crystallization processes.
+Population balance modeling is a widely used framework that can be utilized to describe the evolution of a population of particulate objects, characterized by a number of internal characteristic coordinates (e.g. their size) over time [1-4]. While an extensive literature on solution strategies for such systems exist, the mastering and implementation of these tools may be a time-consuming endeavor. The Crystallization Analysis Toolbox (CAT) is a free and open-source tool for MATLAB currently under development, that is designed to facilitate access to population balance equations (PBEs) to crystallization experts (and novices) unfamiliar with this framework, but with an interest in modeling (semi-)batch crystallization processes.
 
 > [1] Ramkrishna, D. (2000). Population Balances. Academic Press.<br>
 [2] Vetter, T., Mazzotti, M., Brozio, J. (2011). Cryst. Growth Des. 11, 3813-3821.<br>
