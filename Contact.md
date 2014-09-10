@@ -1,6 +1,6 @@
 **CAT is actively developed by the** 
 
-[Automatic Control Laboratory (Prof. Manfred Morari)](http://control.ee.ethz.ch/)
+[Automatic Control Laboratory (Prof. Manfred Morari)](http://control.ee.ethz.ch/)  
 [Separation Process Laboratory (Prof. Marco Mazzotti)](http://www.ipe.ethz.ch/laboratories/spl/)
 
 of ETH Zurich, Switzerland.
