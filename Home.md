@@ -1,5 +1,5 @@
 <table border="0"><tr><td width="500"><h3>Crystallization Analysis Toolbox (CAT) –  
- An Open Source PBE Solver</h3></td> <td><img width="300" src="http://129.132.152.20/CATWIKI/catlogothumb.jpg"></td></table>
+ An Open Source PBE Solver</h3></td> <td><img width="500" src="http://129.132.152.20/CATWIKI/catlogothumb.jpg"></td></table>
 
 
 ***
