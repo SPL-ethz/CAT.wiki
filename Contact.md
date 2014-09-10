@@ -1,19 +1,16 @@
-CAT is developed by 
+**CAT is actively developed by the** 
 
-<address>
-M.Iggland <br>
-[Separation Processes Laboratory](http://www.ipe.ethz.ch/laboratories/spl/people/miggland)<br>
-ETH Zurich<br>
-Prof. M. Mazzotti<br>
-</address>
+[Automatic Control Laboratory (Prof. Manfred Morari)](http://control.ee.ethz.ch/)
+[Separation Process Laboratory (Prof. Marco Mazzotti)](http://www.ipe.ethz.ch/laboratories/spl/)
 
-<br>
-and 
-<br>
+of ETH Zurich, Switzerland.
 
-<address> D.Ochsenbein <br>
-<a href="mailto:ochsenbein@control.ee.ethz.ch"> ochsenbein@control.ee.ethz.ch</a> <br>
-[Automatic Control Laboratory](http://control.ee.ethz.ch/~daveo/) <br>
-ETH Zurich  <br>
-Prof. M. Morari
-</address>
+Current Team Members:
+
+[Dave Ochsenbein](https://github.com/bizzinho)  
+<a href="mailto:ochsenbein@control.ee.ethz.ch"> ochsenbein@control.ee.ethz.ch</a>  
+[Personal Page](http://control.ee.ethz.ch/~daveo/)  
+
+**Former team members:**
+
+[Martin Iggland](https://github.com/miggland) <br>
