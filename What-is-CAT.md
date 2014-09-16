@@ -5,7 +5,9 @@ CAT allows modelling cooling and antisolvent (semi-)batch [[crystallization]]
 processes with homogeneous/heterogeneous nucleation and size
 (in)dependent growth, i.e. problems of a general type:
 
+<!-->
 d(fM)/dt + Md(Gf)/dL = JM*dirac(L)
+<!-->
 
 Where f is a number density function and L a characteristic length of
 the particles; G is a growth rate; M is the total solvent mass. This
