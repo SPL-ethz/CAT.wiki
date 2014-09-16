@@ -12,4 +12,4 @@ These are:
 
 Having specified all necessary data, one can solve and afterwards plot the results by clicking on the corresponding buttons in the box on the right. 
 
-<table border="0"><tr> <td><img width="500" src="http://129.132.152.20/CATWIKI/GUI_8per.png"></td></table>
+<table border="0"><tr> <td><img width="600" src="http://129.132.152.20/CATWIKI/GUI_8per.png"></td></table>
