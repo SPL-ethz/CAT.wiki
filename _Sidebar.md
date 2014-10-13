@@ -12,7 +12,10 @@
       <li> [[Graphical User Interface]] </li>
       <li> [[Load demo files]] </li>
          <ul>
-            [[Dissolution]]
+           <li>  [[Dissolution]] </li>
+           <li>  [[Nucleation]] </li>
+           <li>  [[Size dependent growth]] </li>
+           <li>  [[Dilution]] </li>
          </ul>
   </ul> 
 <li> [[Team]] </li> 
