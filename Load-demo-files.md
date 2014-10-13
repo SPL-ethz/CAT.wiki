@@ -4,7 +4,7 @@ Instead of inserting your own data to the five setting boxes in the graphical us
 
 The different cases are:
 <ul>
-<li> Dissolution </li>
+<li> [Dissolution](https://github.com/SPLIfA/CAT/wiki/Dissolution) </li>
 <li> Nucleation </li>
 <li> Dilution </li>
 <li> Size dependent growth </li>
