@@ -3,9 +3,17 @@ Instead of inserting your own data to the five setting boxes in the graphical us
 <table border="0"><tr> <td><img width="500" src="http://129.132.152.20/CATWIKI/GUI_Matlab.png"></td></table>
 
 The different cases are:
-<ul>
-<li> [Dissolution](https://github.com/SPLIfA/CAT/wiki/Dissolution) </li>
+
+[Dissolution](https://github.com/SPLIfA/CAT/wiki/Dissolution) 
+
+[Nucleation](https://github.com/SPLIfA/CAT/wiki/Nucleation)
+
+[Dilution](https://github.com/SPLIfA/CAT/wiki/Dilution)
+
+[Size dependent growth](https://github.com/SPLIfA/CAT/wiki/Dissolution)
+<!--><ul>
+<li> [Dissolution](https://github.com/SPLIfA/CAT/wiki/Dissolution) </li> 
 <li> Nucleation </li>
 <li> Dilution </li>
 <li> Size dependent growth </li>
-</ul>
+</ul><!-->
