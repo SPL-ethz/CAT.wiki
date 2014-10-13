@@ -10,7 +10,8 @@ The different cases are:
 
 [Dilution](https://github.com/SPLIfA/CAT/wiki/Dilution)
 
-[Size dependent growth](https://github.com/SPLIfA/CAT/wiki/Dissolution)
+[Size dependent growth](https://github.com/SPLIfA/CAT/wiki/Size-dependent-growth)
+
 <!--><ul>
 <li> [Dissolution](https://github.com/SPLIfA/CAT/wiki/Dissolution) </li> 
 <li> Nucleation </li>
