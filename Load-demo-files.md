@@ -7,5 +7,5 @@ The different cases are:
 <li> Dissolution </li>
 <li> Nucleation </li>
 <li> Dilution </li>
-<li> Size dependent Growth </li>
+<li> Size dependent growth </li>
 </ul>
