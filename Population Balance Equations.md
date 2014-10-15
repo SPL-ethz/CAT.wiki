@@ -1,20 +1,19 @@
-The following information are extracted from [1] and [2].
+The population balance (PB) framework is concerned with modeling systems composed of a continuous or discrete number of entities interacting with their environment, generally assumed to be a continuous phase;  typically the entities in question are particles, such as in the case of crystals. 
 
-The population balance equation (PBE) is concerned with modeling a system composed of a continuous or discrete number of entities interacting with their environment, generally assumed to be a continuous phase. Usually the entities are particles. 
+A particle is distinguished by its internal and external coordinates. The internal coordinates of the particle provide properties chosen to represent the entity while the external coordinates usually describe the physical location of the center of mass of the entity. The joint space of internal and external coordinates is referred to as the particle state space.
 
-A particle is distinguised by its internal and external coordinates. The internal coordinates of the particle provide properties chosen to represent the entity while the external coordinates usually describe the physical location of the center of mass of the entity. The joint space of internal and external coordinates is referred to as the particle state space.
+Essential to the formulation of population balance is the assumption that there exists a number density of particles at every point in the particle state space. The population balance equation (PBE), a(n) (integro-)partial differential equation, can then be seen as the equation describing the evolution of this number density function with time.
 
-Fundamental to the formulation of population balance is the assumption that there exists a number density of particles at every point in the particle state space. The PEB is an equation in the foregoing number density and may be regarded as representing a number balance on particles of a particular state. 
+In crystallization, the PBE is typically coupled with the corresponding material balance to take into account e.g. the consumption of solute due to growing crystals. The set of equations is then solved together with initial and boundary conditions through numerical methods, as analytical solutions exist merely for the simplest of cases.
 
-The overall description of the system is given by this PBE coupled to the usual differential equation of mass conservation (material balance).
-
-PBEs are mainly applied by
+PBEs find application in a number of fields that deal with particulate systems, these include
 <ul>
-<li>chemical engineers (crystallization)</li>
-<li>food scientists (emulsions and sterilization) </li>
-<li>biophysicists (population of cells).</li>
+<li>chemical engineering </li>
+<li>process engineering </li>
+<li>biotechnology/bioengineering </li>
 </ul>
 
+More information can be found in [1] and [2].
 
 
 <small> 
