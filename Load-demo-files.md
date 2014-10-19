@@ -3,6 +3,9 @@ Instead of inserting your own data to the five setting boxes in the graphical us
 This can be done by clicking on Load CAT from .mat at bottom right of the GUI. 
 <table border="0"><tr> <td><img width="500" src="http://129.132.152.20/CATWIKI/GUI_Matlab.png"></td></table>
 
+Afterwards, a window pops up showing various folder and mat-files (located in your downloaded branch folder).
+The .mat-files are the available demo cases.
+
 The different cases are:
 
 [Dissolution](https://github.com/SPLIfA/CAT/wiki/Dissolution) 
@@ -12,6 +15,8 @@ The different cases are:
 [Dilution](https://github.com/SPLIfA/CAT/wiki/Dilution)
 
 [Size dependent growth](https://github.com/SPLIfA/CAT/wiki/Size-dependent-growth)
+
+In order to see further instructions and details for each case, click on the link above or choose it in the side menu on the right. For each case, a 
 
 <!--><ul>
 <li> [Dissolution](https://github.com/SPLIfA/CAT/wiki/Dissolution) </li> 
