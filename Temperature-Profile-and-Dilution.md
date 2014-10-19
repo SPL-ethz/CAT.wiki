@@ -23,4 +23,5 @@ The standard units for the properties are:
     <td>kelvin</td>
   </tr>
 </table> 
+
 Nevertheless, units are less important in CAT as long as the same units are used for different properties. Using the tip tool, it is also shown to which properties the units used has to be consistent with.
