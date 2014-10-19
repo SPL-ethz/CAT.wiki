@@ -6,6 +6,8 @@ This can be done by clicking on Load CAT from .mat at bottom right of the GUI.
 Afterwards, a window pops up showing various folder and mat-files (located in your downloaded branch folder).
 The .mat-files are the available demo cases.
 
+<table border="0"><tr> <td><img width="500" src="http://129.132.152.20/CATWIKI/PopUpWindow_LoadCases.png"></td></table>
+
 The different cases are:
 
 [Dissolution](https://github.com/SPLIfA/CAT/wiki/Dissolution) 
@@ -17,7 +19,7 @@ The different cases are:
 [Size dependent growth](https://github.com/SPLIfA/CAT/wiki/Size-dependent-growth)
 
 In order to see further instructions and details for each case, click on the link above or choose it in the side menu on the right. For each case
-* the values set for the specific case are explained 
+* the values that are pre set for the specific case are explained 
 * the solution plots are analyzed and explained such that the demo cases can be taken for self-learners to better understand the possibilities of CAT  
 
 <!--><ul>
