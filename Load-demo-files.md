@@ -18,7 +18,7 @@ The different cases are:
 
 [Size dependent growth](https://github.com/SPLIfA/CAT/wiki/Size-dependent-growth)
 
-In order to see further instructions and details for each case, click on the link above or choose it in the side menu on the right. For each case
+In order to see further instructions and details for each case, click on the link above or in the side menu on the right of this page. For each case
 * the values that are pre set for the specific case are explained 
 * the solution plots are analyzed and explained such that the demo cases can be taken for self-learners to better understand the possibilities of CAT  
 
