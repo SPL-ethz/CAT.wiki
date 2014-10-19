@@ -9,7 +9,7 @@ processes with homogeneous/heterogeneous nucleation and size
 d(fM)/dt + Md(Gf)/dL = JMdirac(L)
 <!-->
 
-<table border="0"><tr> <td><img width="200" src="<img src="" />"></td></table>
+![](http://129.132.152.20/CATWIKI/Equations/PBE_general.png)
 
 
 Where f is a number density function and L a characteristic length of
