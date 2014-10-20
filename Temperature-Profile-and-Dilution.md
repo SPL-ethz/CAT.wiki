@@ -24,4 +24,4 @@ The standard units for the properties are:
   </tr>
 </table> 
 
-Nevertheless, units are less important in CAT as long as the same units are used for different properties. Using the tip tool, it is also shown to which properties the units used has to be consistent with.
+Nevertheless, units are less important in CAT as long as the same units are used for different properties. Using the tip tool, it is also shown to which properties the units used have to be consistent with.
