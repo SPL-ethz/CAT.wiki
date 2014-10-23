@@ -8,3 +8,21 @@ Region I:   linear decrease of temperature while total mass stays constant<br>
 Region II:  constant temperature while total mass increases <br>
 Region III: linear decrease of temperature while total mass stays constant
 
+### Concentration plot
+<table border="0"><tr> <td><img width="250" src="http://129.132.152.20/CATWIKI/DemoCases/Dilution/ConcPlot.png"></td></table>
+
+Region I:   Drop because of consumption of solute due to growth<br>
+Region II:  Dilution <br>
+Region III: same as I
+
+### Concentration plot
+<table border="0"><tr> <td><img width="250" src="http://129.132.152.20/CATWIKI/DemoCases/Dilution/SupersatPlot.png"></td></table>
+
+Region I:   monotonous increase due to temperature drop<br>
+Region II:  decrease because concentration decreases due to increase of total mass <br>
+Region III: balance according to the following relation
+
+
+
+At the beginning, the denominator prevails, later the nominator.
+
