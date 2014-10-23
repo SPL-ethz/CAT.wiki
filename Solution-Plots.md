@@ -22,7 +22,7 @@ Region I:   monotonous increase due to temperature drop<br>
 Region II:  decrease because concentration decreases due to increase of total mass <br>
 Region III: balance according to the following relation
 
+![](http://129.132.152.20/CATWIKI/DemoCases/Dilution/SatEqu.png)
 
-
-At the beginning, the denominator prevails, later the nominator.
+where at the beginning, the denominator prevails, later the nominator.
 
