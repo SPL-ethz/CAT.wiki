@@ -1,4 +1,4 @@
-On this page, general hints are given about the loaded values and functions in this demo case. If you want an overview and an explanation of the resulting plots, click [[here]].
+On this page, general hints are given about the loaded values and functions in this demo case. If you want an overview and an explanation of the resulting plots, click 
 
 ###  Tool Tips
 For each specification that has to be given or field that has to be filled, CAT provides a tool tip. By moving the cursor over the specification's name or over the field, it occurs as illustrated in the following graphic.
