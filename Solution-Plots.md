@@ -33,4 +33,4 @@ where at the beginning, the denominator prevails, later the nominator.
 <table border="0"><tr> <td><img width="350" src="http://129.132.152.20/CATWIKI/DemoCases/Dilution/PSDCumPlot.png"></td></table>
 
 ### PSDs 3D (time evolution)
-<table border="0"><tr> <td><img width="450" src="http://129.132.152.20/CATWIKI/DemoCases/Dilution/PSD3DPlot.png"></td></table>
+<table border="0"><tr> <td><img width="500" src="http://129.132.152.20/CATWIKI/DemoCases/Dilution/PSD3DPlot.png"></td></table>
