@@ -46,3 +46,10 @@ In the first field the temperature profile is set. The default profile is a piec
 Note that the solubility function is an anonymous function with up to two variables. The two variables are temperature (T) and antisolvent mass fraction (xm). However, the default function loaded in this case is a function of temperature only.
 
 The shape factor for a cube is 1 (default). For a sphere it would be Pi/6 (where the characteristic length is the diameter).
+
+### Kinetics
+The growth rate is defined according to formula
+
+![](http://129.132.152.20/CATWIKI/DemoCases/Dilution/GrowthRate_Equ.png)
+
+where the first bracket is a logical expression (growth only if supersaturated), k is a constant and the last bracket denotes the driving force.
