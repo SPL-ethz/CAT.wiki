@@ -15,7 +15,7 @@ Region I:   Drop because of consumption of solute due to growth<br>
 Region II:  Dilution <br>
 Region III: same as I
 
-### Concentration plot
+### Supersaturation plot
 <table border="0"><tr> <td><img width="250" src="http://129.132.152.20/CATWIKI/DemoCases/Dilution/SupersatPlot.png"></td></table>
 
 Region I:   monotonous increase due to temperature drop<br>
