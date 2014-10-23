@@ -38,3 +38,11 @@ In the last field the initial concentration is set. Note that the concentration 
 ![](http://129.132.152.20/CATWIKI/DemoCases/Dilution/DefConc.png)
 
 and therefore it is dimensionless.
+
+### Process settings
+In the first field the temperature profile is set. The default profile is a piecewise linear profile defining three regions. In the second field the profile for the antisolvent is defined. It is also a piecewise linear profile with the same regions but different values giving a different shape of the curve. The profiles will be plotted automatically by solving the system.
+
+### Thermodynamics and substance properties
+Note that the solubility function is an anonymous function with up to two variables. The two variables are temperature (T) and antisolvent mass fraction (xm). However, the default function loaded in this case is a function of temperature only.
+
+The shape factor for a cube is 1 (default). For a sphere it would be Pi/6 (where the characteristic length is the diameter).
