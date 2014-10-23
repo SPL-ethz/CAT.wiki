@@ -26,3 +26,5 @@ Region III: balance according to the following relation
 
 where at the beginning, the denominator prevails, later the nominator.
 
+### Operating system plot
+<table border="0"><tr> <td><img width="250" src="http://129.132.152.20/CATWIKI/DemoCases/Dilution/OperatingSystemPlot.png"></td></table>
