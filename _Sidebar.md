@@ -16,6 +16,9 @@
            <li>  [[Nucleation]] </li>
            <li>  [[Size dependent growth]] </li>
            <li>  [[Temperature Profile and Dilution]] </li>
+              <ul>
+                 <li>  [[Solution Plots]] </li>
+              </ul>
          </ul>
   </ul> 
 <li> [[Team]] </li> 
