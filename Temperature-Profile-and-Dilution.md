@@ -1,4 +1,4 @@
-On this page, general hints are given about the loaded values and functions in this demo case. If you want an overview and an explanation of the resulting plots, click 
+On this page, general hints are given about the loaded values and functions in this demo case. If you want an overview and an explanation of the resulting plots, click [here](https://github.com/SPLIfA/CAT/wiki/Solution-Plots).
 
 ###  Tool Tips
 For each specification that has to be given or field that has to be filled, CAT provides a tool tip. By moving the cursor over the specification's name or over the field, it occurs as illustrated in the following graphic.
@@ -55,3 +55,5 @@ The growth rate is defined according to formula
 ![](http://129.132.152.20/CATWIKI/DemoCases/Dilution/GrowthRate_Equ.png)
 
 where the first bracket is a logical expression (growth only if supersaturated), k is a constant and the last bracket denotes the driving force.
+
+To get an overview and explanation of the solution plots, click [here](https://github.com/SPLIfA/CAT/wiki/Solution-Plots).
