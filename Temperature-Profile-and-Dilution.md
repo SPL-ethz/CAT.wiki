@@ -1,9 +1,10 @@
 On this page, general hints are given about the loaded values and functions in this demo case. If you want an overview and an explanation of the resulting plots, click [here](https://github.com/SPLIfA/CAT/wiki/Solution-Plots).
 
 ### Initial settings
-<table border="0"><tr> <td><img width="400" src="http://129.132.152.20/CATWIKI/DemoCases/Dilution/InitialSettings.png"></td></table>
+<img src="http://129.132.152.20/CATWIKI/DemoCases/Dilution/InitialSettings.png" title="InitialSettings"  width="400" />
 
-<table border="0"><tr> <td><img width="400" src="http://129.132.152.20/CATWIKI/DemoCases/Dilution/EditInitDistri.png"></td></table>
+<img src="http://129.132.152.20/CATWIKI/DemoCases/Dilution/EditInitDistri.png" title="InitialSettings"  width="400" />
+
 The first field specifies the initial particle size distribution. Clicking on "Edit" opens a window which shows a preview of the chosen distribution. Moreover, the underlying grid can be specified by setting the number of grid points and the distance of the so called pivot elements.
 In the second field the initial seed mass is set. 
 The third field asks for the initial mass of the continuous medium, which gives the total mass of solvent and antisolvent. 
