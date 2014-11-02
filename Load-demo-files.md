@@ -1,12 +1,12 @@
 Instead of inserting your own data to the five setting boxes in the graphical user interface (GUI), you can load demo files of certain cases that are included in the CAT.
 
 This can be done by clicking on Load CAT from .mat at bottom right of the GUI. 
-<table border="0"><tr> <td><img width="500" src="http://129.132.152.20/CATWIKI/GUI_Matlab.png"></td></table>
+<img width="500" src="http://129.132.152.20/CATWIKI/GUI_Matlab.png">
 
 Afterwards, a window pops up showing various folder and mat-files (located in your downloaded branch folder).
 The .mat-files are the available demo cases.
 
-<table border="0"><tr> <td><img width="500" src="http://129.132.152.20/CATWIKI/PopUpWindow_LoadCases.png"></td></table>
+<img width="500" src="http://129.132.152.20/CATWIKI/PopUpWindow_LoadCases.png">
 
 The different cases are:
 
