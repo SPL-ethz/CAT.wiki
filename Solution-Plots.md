@@ -1,6 +1,6 @@
 ### Process Variables
 
-In the plot process variables, two graphs show the temperature and total solvent and antisolvent mass profile, respectively.
+In the plot process variables, twe graphs show the temperature and total solvent and antisolvent mass profile, respectively.
 
 <img src="http://129.132.152.20/CATWIKI/DemoCases/Dilution/TempASolvProf.png" title="Profiles"  width="450" />
 
@@ -31,9 +31,21 @@ Region III: balance according to the following relation
 where at the beginning, the denominator prevails, later the nominator.
 
 ### Operating system plot
+
+In this plot the concentration is shown dependent on the temperature. Basically, the information from the concentration and supersaturation plot are respresented in one plot. The three regions mentioned above can be recognized again. Furthermore, the graph shows that the system is supersaturated at any point.
+
 <img src="http://129.132.152.20/CATWIKI/DemoCases/Dilution/OperatingSystemPlot.png" title="OperatingSystem"  width="350" />
 
 ### PSD cumulative properties
+
+In this plot, the 0-th and 3-rd moment and the volume average length are plotted. These are defined as
+
+![](http://129.132.152.20/CATWIKI/DemoCases/Dilution/ithMoment.png)
+
+and
+
+![](http://129.132.152.20/CATWIKI/DemoCases/Dilution/VolumeAvLength.png).
+
 <img width="350" src="http://129.132.152.20/CATWIKI/DemoCases/Dilution/PSDCumPlot.png">
 
 ### PSDs 3D (time evolution)
