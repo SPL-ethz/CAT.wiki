@@ -2,6 +2,7 @@ On this page, general hints are given about the loaded values and functions in t
 
 ### Initial settings
 <table border="0"><tr> <td><img width="400" src="http://129.132.152.20/CATWIKI/DemoCases/Dilution/InitialSettings.png"></td></table>
+
 <table border="0"><tr> <td><img width="400" src="http://129.132.152.20/CATWIKI/DemoCases/Dilution/EditInitDistri.png"></td></table>
 The first field specifies the initial particle size distribution. Clicking on "Edit" opens a window which shows a preview of the chosen distribution. Moreover, the underlying grid can be specified by setting the number of grid points and the distance of the so called pivot elements.
 In the second field the initial seed mass is set. 
