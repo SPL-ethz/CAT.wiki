@@ -40,7 +40,7 @@ In this plot the concentration is shown dependent on the temperature. Basically,
 
 In this plot, the 0-th and 3-rd moment and the volume average length are plotted. These are defined as
 
-![](http://129.132.152.20/CATWIKI/DemoCases/Dilution/ithMoment.png)
+![](http://129.132.152.20/CATWIKI/DemoCases/Dilution/IthMoment.png)
 
 and
 
