@@ -1,6 +1,6 @@
 <h3>Crystallization Analysis Toolbox – An Open Source PBE Solver</h3>
 
-<table border="0"><tr> <td><img width="500" src="http://129.132.152.20/CATWIKI/LogoCAT.png"></td></table>
+<img width="500" src="http://129.132.152.20/CATWIKI/LogoCAT.png">
 
 <!-->
 <table border="0"><tr><td width="400"><h3>Crystallization Analysis Toolbox –  
