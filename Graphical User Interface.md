@@ -1,4 +1,8 @@
-The graphical user interface (GUI) of CAT is clearly arranged. Each box represents initial conditions, settings and properties that need to be specified to solve the governing equations. 
+The graphical user interface (GUI) of CAT is started by typing the command
+
+`CATTube`
+
+in Matlab's command window. Each box represents initial conditions, settings and properties that need to be specified to solve the governing equations. 
 
 These are:
 
