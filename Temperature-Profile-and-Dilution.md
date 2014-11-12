@@ -1,4 +1,4 @@
-On this page, general hints are given about the loaded values and functions in this demo case. If you want an overview and an explanation of the resulting plots, click [here](https://github.com/SPLIfA/CAT/wiki/Solution-Plots).
+On this page, general hints are given about the loaded values and functions in this demo case. If you want an overview and an explanation of the resulting plots, click [here](https://github.com/SPLIfA/CAT/wiki/Solution-Plots-Dilution).
 
 ### Initial settings
 <img src="http://129.132.152.20/CATWIKI/DemoCases/Dilution/InitialSettings.png" title="InitialSettings"  width="400" />
@@ -30,4 +30,4 @@ The growth rate is defined according to formula
 
 where the first bracket is a logical expression (growth only if supersaturated), k is a constant and the last bracket denotes the driving force.
 
-To get an overview and explanation of the solution plots, click [here](https://github.com/SPLIfA/CAT/wiki/Solution-Plots).
+To get an overview and explanation of the solution plots, click [here](https://github.com/SPLIfA/CAT/wiki/Solution-Plots-Dilution).
