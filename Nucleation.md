@@ -1,0 +1,21 @@
+### Process Variables
+
+In the plot process variables, the graphs show the temperature and total solvent and antisolvent mass profile, respectively.
+
+<img src="http://129.132.152.20/CATWIKI/DemoCases/Nucleation/ProcessVariablesSm.png" title="Profiles"  width="450" />
+
+
+### Concentration plot
+
+<img src="http://129.132.152.20/CATWIKI/DemoCases/Nucleation/ConcentrationPlotSm.png" title="Concentration"  width="250" />
+
+
+### Supersaturation plot
+
+<img src="http://129.132.152.20/CATWIKI/DemoCases/Nucleation/SupersatPlotSm.png" title="Supersaturation"  width="250" />
+
+### Operating system plot
+
+In this plot the concentration is shown dependent on the temperature. Basically, the information from the concentration and supersaturation plot are respresented in one plot. 
+
+<img src="http://129.132.152.20/CATWIKI/DemoCases/Nucleation/OperSysPlotSm.png" title="OperatingSystem"  width="350" />
