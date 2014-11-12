@@ -15,12 +15,12 @@
            <li>  [[Dissolution]] </li>
            <li>  [[Nucleation]] </li>
                <ul>
-                 <li>  [[Solution Plots]] </li>
+                 <li>  [[Solution Plots Nucleation]] </li>
               </ul>
            <li>  [[Size dependent growth]] </li>
            <li>  [[Temperature Profile and Dilution]] </li>
               <ul>
-                 <li>  [[Solution Plots]] </li>
+                 <li>  [[Solution Plots Dilution]] </li>
               </ul>
          </ul>
   </ul> 
