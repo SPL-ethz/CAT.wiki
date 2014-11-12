@@ -14,6 +14,9 @@
          <ul>
            <li>  [[Dissolution]] </li>
            <li>  [[Nucleation]] </li>
+               <ul>
+                 <li>  [[Solution Plots]] </li>
+              </ul>
            <li>  [[Size dependent growth]] </li>
            <li>  [[Temperature Profile and Dilution]] </li>
               <ul>
