@@ -1,6 +1,6 @@
 ### Process Variables
 
-In the plot process variables, twe graphs show the temperature and total solvent and antisolvent mass profile, respectively.
+In the plot process variables, the graphs show the temperature and total solvent and antisolvent mass profile, respectively.
 
 <img src="http://129.132.152.20/CATWIKI/DemoCases/Dilution/TempASolvProf.png" title="Profiles"  width="450" />
 
