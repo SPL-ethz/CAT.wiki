@@ -14,3 +14,14 @@ In the last field the initial concentration is set. Note that the concentration 
 ![](http://129.132.152.20/CATWIKI/DemoCases/Dilution/DefConc.png)
 
 and therefore it is dimensionless.
+
+### Kinetics
+The growth rate is defined according to formula
+
+![](http://129.132.152.20/CATWIKI/DemoCases/Dilution/GrowthRate_Equ.png)
+
+where the first bracket is a logical expression (growth only if supersaturated), k is a constant and the last bracket denotes the driving force.
+
+This time, the nucleation rate is non-zero. The nucleation rate is a function of supersaturation, temperature, moments of the distribution and time t. It is defined as an anonymous function.
+
+
