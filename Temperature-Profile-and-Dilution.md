@@ -30,4 +30,6 @@ The growth rate is defined according to formula
 
 where the first bracket is a logical expression (growth only if supersaturated), k is a constant and the last bracket denotes the driving force.
 
+Nucleation is set to zero.
+
 To get an overview and explanation of the solution plots, click [here](https://github.com/SPLIfA/CAT/wiki/Solution-Plots-Dilution).
