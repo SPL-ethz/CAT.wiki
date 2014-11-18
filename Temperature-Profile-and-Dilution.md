@@ -24,6 +24,8 @@ Note that the solubility function is an anonymous function with up to two variab
 The shape factor for a cube is 1 (default). For a sphere it would be Pi/6 (where the characteristic length is the diameter).
 
 ### Kinetics
+<img src="http://129.132.152.20/CATWIKI/DemoCases/Dilution/KineticsGUI.png" title="InitialSettings"  width="400" />
+
 The growth rate is defined according to formula
 
 ![](http://129.132.152.20/CATWIKI/DemoCases/Dilution/GrowthRate_Equ.png)
