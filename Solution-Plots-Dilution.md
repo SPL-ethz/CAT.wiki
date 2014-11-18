@@ -38,7 +38,7 @@ In this plot the concentration is shown dependent on the temperature. Basically,
 
 ### PSD cumulative properties
 
-In this plot, the 0-th moment, 3-rd moment and the volume average length are plotted. The moments are defined as
+In this plot, the 0-th and 3-rd moment of the distribution and the volume average length are plotted. The moments are defined as
 
 ![](http://129.132.152.20/CATWIKI/DemoCases/Dilution/IthMoment.png)
 
