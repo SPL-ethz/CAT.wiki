@@ -16,6 +16,8 @@ In the last field the initial concentration is set. Note that the concentration 
 and therefore it is dimensionless.
 
 ### Kinetics
+<img src="http://129.132.152.20/CATWIKI/DemoCases/Nucleation/KineticsGUI.png" title="InitialSettings"  width="400" />
+
 The growth rate is defined according to formula
 
 ![](http://129.132.152.20/CATWIKI/DemoCases/Dilution/GrowthRate_Equ.png)
