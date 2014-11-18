@@ -4,6 +4,7 @@ In the plot process variables, the graphs show the temperature and total solvent
 
 <img src="http://129.132.152.20/CATWIKI/DemoCases/Nucleation/ProcessVariablesSm.png" title="Profiles"  width="450" />
 
+In these plots the profiles set in the GUI in the field process settings are plotted. The temperature decreases linearly while the total mass is kept constant.
 
 ### Concentration plot
 
