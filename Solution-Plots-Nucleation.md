@@ -10,6 +10,9 @@ In these plots the profiles set in the GUI in the field process settings are plo
 
 <img src="http://129.132.152.20/CATWIKI/DemoCases/Nucleation/ConcentrationPlotSm.png" title="Concentration"  width="250" />
 
+There are two effects competing and influecing the concentration.
+1. growth rate
+
 
 ### Supersaturation plot
 
