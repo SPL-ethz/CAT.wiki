@@ -22,10 +22,12 @@ According to the plot, the effects of the growth rate are stronger. Thus, the co
 
 <img src="http://129.132.152.20/CATWIKI/DemoCases/Nucleation/SupersatPlotSm.png" title="Supersaturation"  width="250" />
 
-The supersaturation increases linearly.
+The supersaturation increases linearly. The reason is the linear temperature decrease.
 
 ### Operating system plot
 
 In this plot the concentration is shown dependent on the temperature. Basically, the information from the concentration and supersaturation plot are respresented in one plot. 
 
 <img src="http://129.132.152.20/CATWIKI/DemoCases/Nucleation/OperSysPlotSm.png" title="OperatingSystem"  width="350" />
+
+Since the temperature decreases linearly while the concentration only falls slightly, the final concentration only evolves in the supersaturated domain. 
