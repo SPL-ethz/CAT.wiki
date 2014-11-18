@@ -11,12 +11,18 @@ In these plots the profiles set in the GUI in the field process settings are plo
 <img src="http://129.132.152.20/CATWIKI/DemoCases/Nucleation/ConcentrationPlotSm.png" title="Concentration"  width="250" />
 
 There are two effects competing and influecing the concentration.
-1. growth rate
+
+1. growth rate: consumption of solute
+2. nucleation: production of solute
+
+According to the plot, the effects of the growth rate are stronger. Thus, the concentration drops slightly.
 
 
 ### Supersaturation plot
 
 <img src="http://129.132.152.20/CATWIKI/DemoCases/Nucleation/SupersatPlotSm.png" title="Supersaturation"  width="250" />
+
+The supersaturation increases linearly.
 
 ### Operating system plot
 
