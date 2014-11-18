@@ -1,3 +1,5 @@
+The process of creating a new solid phase from a supersaturated homogeneous mother phase is called nucleation and is central to all types of crystallization.[1]
+
 On this page, general hints are given about the loaded values and functions in this demo case. If you want an overview and an explanation of the resulting plots, click [here](https://github.com/SPLIfA/CAT/wiki/Solution-Plots-Nucleation).
 
 ### Initial settings
