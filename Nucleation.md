@@ -37,4 +37,6 @@ where the first bracket is a logical expression (growth only if supersaturated),
 
 This time, the **nucleation rate** is non-zero. The nucleation rate is a function of supersaturation, temperature, moments of the distribution and time t. It is defined as an anonymous function.
 
-
+<small> 
+  > [1] Davey, R., & Garside, J. (2000). From molecules to crystallizers. Oxford University Press.
+</small>
