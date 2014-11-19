@@ -13,6 +13,9 @@
       <li> [[Load demo files]] </li>
          <ul>
            <li>  [[Dissolution]] </li>
+               <ul>
+                 <li>  [[Solution Plots Dissolution]] </li>
+              </ul>
            <li>  [[Nucleation]] </li>
                <ul>
                  <li>  [[Solution Plots Nucleation]] </li>
