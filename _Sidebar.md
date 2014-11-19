@@ -21,6 +21,9 @@
                  <li>  [[Solution Plots Nucleation]] </li>
               </ul>
            <li>  [[Size dependent growth]] </li>
+              <ul>
+                 <li>  [[Solution Plots Growth]] </li>
+              </ul>
            <li>  [[Temperature Profile and Dilution]] </li>
               <ul>
                  <li>  [[Solution Plots Dilution]] </li>
