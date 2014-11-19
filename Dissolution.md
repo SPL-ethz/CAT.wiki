@@ -25,7 +25,7 @@ The shape factor for a cube is 1 (default). For a sphere it would be Pi/6 (where
 
 
 ### Kinetics
-<img src="http://129.132.152.20/CATWIKI/DemoCases/Nucleation/KineticsGUI.png" title="InitialSettings"  width="400" />
+<img src="http://129.132.152.20/CATWIKI/DemoCases/Dissolution/Kinetics.png" title="InitialSettings"  width="400" />
 
 The growth rate is defined according to formula
 
@@ -33,4 +33,4 @@ The growth rate is defined according to formula
 
 where the first bracket is a logical expression (growth only if supersaturated), k is a constant and the last bracket denotes the driving force.
 
-This time, the **nucleation rate** is non-zero. The nucleation rate is a function of supersaturation, temperature, moments of the distribution and time t. It is defined as an anonymous function.
+The nucleation rate in this case is set to zero.
