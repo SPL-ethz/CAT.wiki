@@ -15,7 +15,7 @@ Region III: linear decrease of temperature while total mass stays constant
 <img src="http://129.132.152.20/CATWIKI/DemoCases/Dilution/ConcPlot.png" title="Concentration"  width="250" />
 
 Region I:   Drop because of consumption of solute due to growth<br>
-Region II:  Dilution <br>
+Region II:  Dilution due to increase in total mass<br>
 Region III: same as I
 
 ### Supersaturation plot
