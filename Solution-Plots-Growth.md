@@ -16,18 +16,17 @@ The total mass stays constant throughout the process.
 
 <img src="http://129.132.152.20/CATWIKI/DemoCases/SizeDepGrowth/ConcPlot.png" title="Concentration"  width="250" />
 
-Region I:   Increase due to temperature drop in subsaturated state<br>
+Region I:   <br>
 Region II:   <br>
-Region III: After certain time, saturated state is reached. <br>
-            From that point on, the concentration decreases due to growth of crystals.
+Region III: 
 
 ### Supersaturation plot
 
 <img src="http://129.132.152.20/CATWIKI/DemoCases/SizeDepGrowth/SupersatPlot.png" title="Supersaturation"  width="250" />
 
-Region I:   monotonous increase due to temperature drop<br>
-Region II:  constant when neither temperature nor total mass changes <br>
-Region III: increase to 1 and afterwards balance according to the following relation
+Region I:   <br>
+Region II:  <br>
+Region III: balance according to the following relation
 
 ![](http://129.132.152.20/CATWIKI/DemoCases/Dilution/SatEqu.png)
 
@@ -35,7 +34,8 @@ where all of the time the decrease in the denominator prevails over the decrease
 
 ### Operating system plot
 
-In this plot the concentration is shown dependent on the temperature. Basically, the information from the concentration and supersaturation plot are respresented in one plot. The three regions mentioned above can be recognized again. Note that it can nicely be seen that our process starts in the subsaturated domain.
+In this plot the concentration is shown dependent on the temperature. Basically, the information from the concentration and supersaturation plot are respresented in one plot. The three regions mentioned above can be recognized again. 
+
 <img src="http://129.132.152.20/CATWIKI/DemoCases/SizeDepGrowth/OperatingSystemPlot.png" title="OperatingSystem"  width="350" />
 
 ### PSD cumulative properties
