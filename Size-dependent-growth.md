@@ -31,6 +31,6 @@ The growth rate is defined according to formula
 
 ![](http://129.132.152.20/CATWIKI/DemoCases/Dilution/GrowthRate_Equ.png)
 
-where the first bracket is a logical expression (growth only if supersaturated), k is a constant and the last bracket denotes the driving force.
+where the first bracket is a logical expression (growth only if supersaturated), k is a constant and the last bracket denotes the driving force. In this case, it depends on the size y of the crystal.
 
 The nucleation rate in this case is set to zero.
