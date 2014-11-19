@@ -16,26 +16,26 @@ The total mass stays constant throughout the process.
 
 <img src="http://129.132.152.20/CATWIKI/DemoCases/Dissolution/ConcPlot.png" title="Concentration"  width="250" />
 
-Region I:   Drop because of consumption of solute due to growth<br>
-Region II:  Dilution <br>
-Region III: same as I
+Region I:   Increase due to temperature drop in subsaturated state<br>
+Region II:   <br>
+Region III: After certain time, saturated state is reached. <br>
+            From that point on, the concentration decreases due to growth of crystals.
 
 ### Supersaturation plot
 
 <img src="http://129.132.152.20/CATWIKI/DemoCases/Dissolution/SupersatPlot.png" title="Supersaturation"  width="250" />
 
 Region I:   monotonous increase due to temperature drop<br>
-Region II:  decrease because concentration decreases due to increase of total mass <br>
-Region III: balance according to the following relation
+Region II:  constant when neither temperature nor total mass changes <br>
+Region III: increase to 1 and afterwards balance according to the following relation
 
 ![](http://129.132.152.20/CATWIKI/DemoCases/Dilution/SatEqu.png)
 
-where at the beginning, the denominator prevails, later the nominator.
+where all of the time the decrease in the denominator prevails over the decrease in the nominator.
 
 ### Operating system plot
 
-In this plot the concentration is shown dependent on the temperature. Basically, the information from the concentration and supersaturation plot are respresented in one plot. The three regions mentioned above can be recognized again. Furthermore, the graph shows that the system is supersaturated at any point.
-
+In this plot the concentration is shown dependent on the temperature. Basically, the information from the concentration and supersaturation plot are respresented in one plot. The three regions mentioned above can be recognized again. 
 <img src="http://129.132.152.20/CATWIKI/DemoCases/Dissolution/OperatingSystemPlot.png" title="OperatingSystem"  width="350" />
 
 ### PSD cumulative properties
