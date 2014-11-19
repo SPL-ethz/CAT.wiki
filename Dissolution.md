@@ -1,4 +1,4 @@
-On this page, general hints are given about the loaded values and functions in this demo case. If you want an overview and explanation of the resulting plots, click [here](https://github.com/SPLIfA/CAT/wiki/Solution-Plots-Nucleation).
+On this page, general hints are given about the loaded values and functions in this demo case. If you want an overview and explanation of the resulting plots, click [here](https://github.com/SPLIfA/CAT/wiki/Solution-Plots-Dissolution).
 
 ### Initial settings
 <img src="http://129.132.152.20/CATWIKI/DemoCases/Dissolution/InitialSettings.png" title="InitialSettings"  width="400" />
