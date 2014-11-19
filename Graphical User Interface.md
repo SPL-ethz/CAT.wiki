@@ -35,7 +35,7 @@ The standard units for the properties are:
  <table style="width:60%">
   <tr>
     <td>mass</td>
-    <td>gramm</td>
+    <td>gram</td>
   </tr>
   <tr>
     <td>length</td>
