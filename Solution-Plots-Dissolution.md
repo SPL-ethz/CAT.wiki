@@ -35,7 +35,7 @@ where all of the time the decrease in the denominator prevails over the decrease
 
 ### Operating system plot
 
-In this plot the concentration is shown dependent on the temperature. Basically, the information from the concentration and supersaturation plot are respresented in one plot. The three regions mentioned above can be recognized again. 
+In this plot the concentration is shown dependent on the temperature. Basically, the information from the concentration and supersaturation plot are respresented in one plot. The three regions mentioned above can be recognized again. Note that it can nicely be seen that our process starts in the subsaturated domain.
 <img src="http://129.132.152.20/CATWIKI/DemoCases/Dissolution/OperatingSystemPlot.png" title="OperatingSystem"  width="350" />
 
 ### PSD cumulative properties
