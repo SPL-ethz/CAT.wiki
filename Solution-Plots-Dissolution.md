@@ -4,11 +4,13 @@ In the plot process variables, the graphs show the temperature and total solvent
 
 <img src="http://129.132.152.20/CATWIKI/DemoCases/Dissolution/TempASolvProf.png" title="Profiles"  width="450" />
 
-Both graphs can be separated into three regions:
+The temperature graph can be separated into three regions:
 
-Region I:   linear decrease of temperature while total mass stays constant<br>
-Region II:  constant temperature while total mass increases <br>
-Region III: linear decrease of temperature while total mass stays constant
+Region I:   strong linear decrease of temperature<br>
+Region II:  constant temperature <br>
+Region III: lower linear decrease of temperature
+
+The total mass stays constant throughout the process.
 
 ### Concentration plot
 
