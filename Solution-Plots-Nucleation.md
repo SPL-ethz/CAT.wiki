@@ -15,7 +15,7 @@ There are two effects competing and influecing the concentration.
 1. growth rate: consumption of solute
 2. nucleation: production of solute
 
-According to the plot, the effects of the growth rate are stronger. Thus, the concentration drops slightly.
+According to the plot, the effects of the growth rate are stronger. However, the drop in concentration is very small.
 
 
 ### Supersaturation plot
