@@ -16,10 +16,9 @@ The total mass stays constant throughout the process.
 
 <img src="http://129.132.152.20/CATWIKI/DemoCases/Dissolution/ConcPlot.png" title="Concentration"  width="250" />
 
-Region I:   Increase due to temperature drop in subsaturated state<br>
-Region II:   <br>
-Region III: After certain time, saturated state is reached. <br>
-            From that point on, the concentration decreases due to growth of crystals.
+First, the concentration increases due to a temperature drop in the subsaturated state. <br>
+The maximum is reached when the state switches from subsaturated to supersaturated (solubility curve, S=1). <br>
+Afterwards, the concentration decreases again.
 
 ### Supersaturation plot
 
@@ -36,6 +35,7 @@ where all of the time the decrease in the denominator prevails over the decrease
 ### Operating system plot
 
 In this plot the concentration is shown dependent on the temperature. Basically, the information from the concentration and supersaturation plot are respresented in one plot. The three regions mentioned above can be recognized again. Note that it can nicely be seen that our process starts in the subsaturated domain.
+
 <img src="http://129.132.152.20/CATWIKI/DemoCases/Dissolution/OperatingSystemPlot.png" title="OperatingSystem"  width="350" />
 
 ### PSD cumulative properties
