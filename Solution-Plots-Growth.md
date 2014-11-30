@@ -16,17 +16,13 @@ The total mass stays constant throughout the process.
 
 <img src="http://129.132.152.20/CATWIKI/DemoCases/SizeDepGrowth/ConcPlot.png" title="Concentration"  width="250" />
 
-Region I:   <br>
-Region II:   <br>
-Region III: 
+The concentration decreases permanently because mass of the solute is taken away due to the growth rate.
 
 ### Supersaturation plot
 
 <img src="http://129.132.152.20/CATWIKI/DemoCases/SizeDepGrowth/SupersatPlot.png" title="Supersaturation"  width="250" />
 
-Region I:   <br>
-Region II:  <br>
-Region III: balance according to the following relation
+The supersaturation plot is a representation of the following equation:
 
 ![](http://129.132.152.20/CATWIKI/DemoCases/Dilution/SatEqu.png)
 
@@ -37,6 +33,11 @@ where all of the time the decrease in the denominator prevails over the decrease
 In this plot the concentration is shown dependent on the temperature. Basically, the information from the concentration and supersaturation plot are respresented in one plot. The three regions mentioned above can be recognized again. 
 
 <img src="http://129.132.152.20/CATWIKI/DemoCases/SizeDepGrowth/OperatingSystemPlot.png" title="OperatingSystem"  width="350" />
+
+### Change in the distribution due to size dependent growth
+Since in this case the growth rate is size dependent, bigger crystals grow faster than smaller ones. As a consequence, smaller particles at the outer part of the distribution curve are pushed further outside. This leads to a widening of the distribution plot. The following graph shows the inital distribution in blue and the final one in green.
+
+<img src="http://129.132.152.20/CATWIKI/Matlab/DemoCases/SizeDepGrowth/Distribution_StartEnd.png" title="OperatingSystem"  width="350" />
 
 ### PSD cumulative properties
 
