@@ -6,7 +6,7 @@ This can be done by clicking on Load CAT from .mat at bottom right of the GUI.
 Afterwards, a window pops up showing various folders and mat-files (located in your downloaded branch folder).
 The .mat-files are the available demo cases.
 
-<img width="500" src="http://129.132.152.20/CATWIKI/PopUpWindow_LoadCases1.png">
+<img width="200" src="http://129.132.152.20/CATWIKI/PopUpWindow_LoadCases1.png">
 
 The different cases are:
 
