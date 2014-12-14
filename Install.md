@@ -1,7 +1,5 @@
-Extract the zip file somewhere, copy the whole folder to somewhere where
-you keep Matlab files, or in the Matlab toolbox folder
-
-Once this is done, either add the folder to your Matlab path by:
+Extract the zip file and copy the whole content to somewhere where
+you keep Matlab files. Afterwards, add the folder to your Matlab path by:
 
 ###### Adding the folder to the path:
     >> addpath(folder)
