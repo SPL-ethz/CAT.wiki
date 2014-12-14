@@ -1,4 +1,4 @@
-The graphical user interface (GUI) of CAT is started by typing the command
+The graphical user interface (GUI) of CAT is opened by typing the command
 
 `CATTube`
 
