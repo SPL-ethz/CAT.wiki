@@ -12,7 +12,7 @@ d(fM)/dt + Md(Gf)/dL = JMdirac(L)
 ![](http://129.132.152.20/CATWIKI/Equations/PBE_general1.png)
 
 
-Where f is a number density function and L a characteristic length of
+where f is a number density function and L a characteristic length of
 the particles; G is a growth rate; M is the total solvent mass. This
 equation is coupled with a mass balance for the solution phase.
 
