@@ -8,7 +8,7 @@ The temperature graph can be separated into three regions:
 
 Region I:   strong linear decrease of temperature<br>
 Region II:  constant temperature <br>
-Region III: lower linear decrease of temperature
+Region III: low linear decrease of temperature
 
 The total mass stays constant throughout the process.
 
@@ -30,7 +30,7 @@ Region III: increase to 1 and afterwards balance according to the following rela
 
 ![](http://129.132.152.20/CATWIKI/DemoCases/Dilution/SatEqu.png)
 
-where all of the time the decrease in the denominator prevails over the decrease in the nominator.
+where all time the decrease in the denominator prevails over the decrease in the nominator.
 
 ### Operating system plot
 
