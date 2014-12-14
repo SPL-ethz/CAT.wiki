@@ -3,7 +3,7 @@ facilitating access to [[population balance equations]].
 
 CAT allows modelling cooling and antisolvent (semi-)batch [[crystallization]]
 processes with homogeneous/heterogeneous nucleation and size
-(in)dependent growth, i.e. problems of a general type:
+(in-)dependent growth, i.e. problems of a general type:
 
 <!-->
 d(fM)/dt + Md(Gf)/dL = JMdirac(L)
