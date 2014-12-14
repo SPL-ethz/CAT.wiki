@@ -26,8 +26,6 @@ The supersaturation plot is a representation of the following equation:
 
 ![](http://129.132.152.20/CATWIKI/DemoCases/Dilution/SatEqu.png)
 
-where all of the time the decrease in the denominator prevails over the decrease in the nominator.
-
 ### Operating system plot
 
 In this plot the concentration is shown dependent on the temperature. Basically, the information from the concentration and supersaturation plot are respresented in one plot. The three regions mentioned above can be recognized again. 
