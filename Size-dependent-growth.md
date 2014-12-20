@@ -29,7 +29,7 @@ The shape factor for a cube is 1 (default). For a sphere it would be Pi/6 (where
 
 The growth rate is defined according to formula
 
-![](http://129.132.152.20/CATWIKI/Matlab/DemoCases/SizeDepGrowth/GrowthRateNew.png)
+![](http://129.132.152.20/CATWIKI/Equations/GrowthRateNew.png)
 
 In this case, it depends on the size L of the crystal.
 
