@@ -10,7 +10,8 @@ of ETH Zurich, Switzerland.
 <a href="mailto:ochsenbein@control.ee.ethz.ch"> ochsenbein@control.ee.ethz.ch</a>  
 [Personal Page](http://control.ee.ethz.ch/~daveo/)  
 
-* [Tobias Stark](https://github.com/tobistark)
+
 
 *Former team members:*  
-* [Martin Iggland](https://github.com/miggland) <br>
+* [Dr. Martin Iggland](https://github.com/miggland) <br>
+* [Tobias Stark](https://github.com/tobistark)
