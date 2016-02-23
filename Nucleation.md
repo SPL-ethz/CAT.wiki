@@ -3,7 +3,7 @@ The process of creating a new solid phase from a supersaturated homogeneous moth
 On this page, general hints are given about the loaded values and functions in this demo case. If you want an overview and explanation of the resulting plots, click [here](https://github.com/SPLIfA/CAT/wiki/Solution-Plots-Nucleation).
 
 ### Initial settings
-<img src="http://129.132.152.20/CATWIKI/Matlab/DemoCases/Nucleation/InitialSettings.png" title="InitialSettings"  width="400" />
+<img src="http://129.132.152.104/CATWIKI/Matlab/DemoCases/Nucleation/InitialSettings.png" title="InitialSettings"  width="400" />
 
 <img src="http://129.132.152.20/CATWIKI/Matlab/DemoCases/Nucleation/InitDistribution.png" title="InitialSettings"  width="400" />
 
