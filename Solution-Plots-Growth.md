@@ -41,11 +41,11 @@ Since in this case the growth rate is size dependent, bigger crystals grow faste
 
 In this plot, the 0-th and 3-rd moment of the distribution and the volume average length are plotted. The moments are defined as
 
-![](http://129.132.152.104/CATWIKI/DemoCases/Dilution/IthMoment.png)
+![](http://129.132.152.104/CATWIKI/Matlab/DemoCases/Dilution/IthMoment.png)
 
 and the volume average length is defined as
 
-![](http://129.132.152.104/CATWIKI/DemoCases/Dilution/VolumeAvLength.png).
+![](http://129.132.152.104/CATWIKI/Matlab/DemoCases/Dilution/VolumeAvLength.png).
 
 <img width="350" src="http://129.132.152.104/CATWIKI/Matlab/DemoCases/SizeDepGrowth/PSDCumPlot.png">
 
