@@ -1,9 +1,9 @@
 On this page, general hints are given about the loaded values and functions in this demo case. If you want an overview and explanation of the resulting plots, click [here](https://github.com/SPLIfA/CAT/wiki/Solution-Plots-Growth).
 
 ### Initial settings
-<img src="http://129.132.152.20/CATWIKI/Matlab/DemoCases/SizeDepGrowth/InitialSettings.png" title="InitialSettings"  width="400" />
+<img src="http://129.132.152.104/CATWIKI/Matlab/DemoCases/SizeDepGrowth/InitialSettings.png" title="InitialSettings"  width="400" />
 
-<img src="http://129.132.152.20/CATWIKI/Matlab/DemoCases/SizeDepGrowth/InitSetDist.png" title="InitialSettings"  width="400" />
+<img src="http://129.132.152.104/CATWIKI/Matlab/DemoCases/SizeDepGrowth/InitSetDist.png" title="InitialSettings"  width="400" />
 
 The first field specifies the initial particle size distribution. Clicking on "Edit" opens a window which shows a preview of the chosen distribution. Moreover, the underlying grid can be specified by setting the number of grid points and the distance of the so called pivot elements. Something special for this case is the use of a **logarithmic grid**. <br>
 In the second field the initial seed mass is set. <br>
@@ -11,7 +11,7 @@ The third field asks for the initial mass of the continuous medium, which gives 
 
 In the last field the initial concentration is set. Note that the concentration is defined as
 
-![](http://129.132.152.20/CATWIKI/Matlab/DemoCases/Dilution/DefConc.png)
+![](http://129.132.152.104/CATWIKI/Matlab/DemoCases/Dilution/DefConc.png)
 
 and therefore it is dimensionless.
 
@@ -25,11 +25,11 @@ The shape factor for a cube is 1 (default). For a sphere it would be Pi/6 (where
 
 
 ### Kinetics
-<img src="http://129.132.152.20/CATWIKI/Matlab/DemoCases/SizeDepGrowth/Kinetics.png" title="InitialSettings"  width="400" />
+<img src="http://129.132.152.104/CATWIKI/Matlab/DemoCases/SizeDepGrowth/Kinetics.png" title="InitialSettings"  width="400" />
 
 The growth rate is defined according to formula
 
-![](http://129.132.152.20/CATWIKI/Equations/GrowthRateNew.png)
+![](http://129.132.152.104/CATWIKI/Equations/GrowthRateNew.png)
 
 In this case, it depends on the size L of the crystal.
 
