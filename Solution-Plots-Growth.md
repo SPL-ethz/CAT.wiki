@@ -24,7 +24,7 @@ The concentration decreases permanently because mass of the solute is taken away
 
 The supersaturation plot is a representation of the following equation:
 
-![](http://129.132.152.104/CATWIKI/DemoCases/Dilution/SatEqu.png)
+![](http://129.132.152.104/CATWIKI/Matlab/DemoCases/Dilution/SatEqu.png)
 
 ### Operating system plot
 
