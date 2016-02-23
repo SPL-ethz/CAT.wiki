@@ -26,13 +26,13 @@ Region I:   monotonous increase due to temperature drop<br>
 Region II:  decrease because concentration decreases due to increase of total mass <br>
 Region III: balance according to the following relation
 
-![](http://129.132.152.104/CATWIKI/DemoCases/Dilution/SatEqu.png)
+![](http://129.132.152.104/CATWIKI/Matlab/DemoCases/Dilution/SatEqu.png)
 
 where at the beginning, the denominator prevails, later the nominator.
 
 ### Operating system plot
 
-In this plot the concentration is shown dependent on the temperature. Basically, the information from the concentration and supersaturation plot are respresented in one plot. The three regions mentioned above can be recognized again. Furthermore, the graph shows that the system is supersaturated at any point.
+In this plot the concentration is shown dependent on the temperature. Basically, the information from the concentration and supersaturation plot are represented in one plot. The three regions mentioned above can be recognized again. Furthermore, the graph shows that the system is supersaturated at any point.
 
 <img src="http://129.132.152.104/CATWIKI/Matlab/DemoCases/Dilution/OperatingSystemPlot.png" title="OperatingSystem"  width="350" />
 
