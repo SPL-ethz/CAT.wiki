@@ -28,7 +28,7 @@ Region I:   monotonous increase due to temperature drop<br>
 Region II:  constant when neither temperature nor total mass changes <br>
 Region III: increase to 1 and afterwards balance according to the following relation
 
-![](http://129.132.152.104/CATWIKI/DemoCases/Dilution/SatEqu.png)
+![](http://129.132.152.104/CATWIKI/SatEqu.png)
 
 where all time the decrease in the denominator prevails over the decrease in the nominator.
 
@@ -42,11 +42,11 @@ In this plot the concentration is shown dependent on the temperature. Basically,
 
 In this plot, the 0-th and 3-rd moment of the distribution and the volume average length are plotted. The moments are defined as
 
-![](http://129.132.152.104/CATWIKI/DemoCases/Dilution/IthMoment.png)
+![](http://129.132.152.104/CATWIKI/IthMoment.png)
 
 and the volume average length is defined as
 
-![](http://129.132.152.104/CATWIKI/DemoCases/Dilution/VolumeAvLength.png).
+![](http://129.132.152.104/CATWIKI/VolumeAvLength.png).
 
 <img width="350" src="http://129.132.152.104/CATWIKI/Matlab/DemoCases/Dissolution/PSDCumPlot.png">
 
