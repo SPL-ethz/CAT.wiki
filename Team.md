@@ -12,6 +12,6 @@ of ETH Zurich, Switzerland.
 
 
 *Former team members:*  
-* [Dr. Dave Ochsenbein](https://github.com/bizzinho)  <br>
+* [Dr. David Ochsenbein](https://github.com/bizzinho)  <br>
 * [Dr. Martin Iggland](https://github.com/miggland) <br>
 * [Tobias Stark](https://github.com/tobistark)
