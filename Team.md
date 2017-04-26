@@ -6,12 +6,12 @@
 of ETH Zurich, Switzerland.
 
 *Current Team Members:*  
-* [Dr. Dave Ochsenbein](https://github.com/bizzinho)  
-<a href="mailto:ochsenbein@control.ee.ethz.ch"> ochsenbein@control.ee.ethz.ch</a>  
-[Personal Page](http://control.ee.ethz.ch/~daveo/)  
+* Ashwin Kumar Rajagopalan <a href="mailto:ashwinr@ethz.ch"> ashwinr@ethz.ch</a>  
+[Personal Page](http://www.spl.ethz.ch/content/specialinterest/mavt/process-engineering/separation-processes-laboratory/en/the-group/people/person-detail.html?persid=221735)  
 
 
 
 *Former team members:*  
+* [Dr. Dave Ochsenbein](https://github.com/bizzinho)  <br>
 * [Dr. Martin Iggland](https://github.com/miggland) <br>
 * [Tobias Stark](https://github.com/tobistark)
